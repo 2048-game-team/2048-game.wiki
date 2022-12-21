@@ -1,0 +1,1 @@
+[The document with pages' list](https://disk.yandex.ru/i/SxpJVtEcdyJ-eA)
