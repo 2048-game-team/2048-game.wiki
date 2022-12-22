@@ -1,13 +1,13 @@
-/ - Start
-/game - Game
-/game/settings - GameSettings
-/game/pause - GamePause
-/game/end - GameEnd
-/login - Login
-/register - Register
-/profile - Profile
-/profile/edit - EditProfile
-/profile/avatar - Avatar
-/profile/change-password - ChangePassword
-/leaderboard - Leaderboard
-/forum - Forum
+* / - Start
+* /game - Game
+* /game/settings - GameSettings
+* /game/pause - GamePause
+* /game/end - GameEnd
+* /login - Login
+* /register - Register
+* /profile - Profile
+* /profile/edit - EditProfile
+* /profile/avatar - Avatar
+* /profile/change-password - ChangePassword
+* /leaderboard - Leaderboard
+* /forum - Forum
